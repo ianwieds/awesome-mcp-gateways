@@ -75,7 +75,7 @@ A gateway gives many agents one governed way into many MCP servers. Plain MCP se
 - [MCP Manager](https://www.mcpmanager.ai) - Enterprise gateway with access controls, audit trails and guardrails for MCP.
 - [mcpgate](https://mcpgate.de) - Self-hosted gateway with PII pseudonymization, policy hooks and built-in integrations.
 - [Metorial](https://metorial.com) - Connects agents to many integrations over MCP, with tracing and access control.
-- [MintMCP](https://mintmcp.com) - Hosted gateway with one-click server deploys, SSO, role rules and monitoring.
+- [Mintive (formerly MintMCP)](https://mintive.com) - Hosted gateway with one-click server deploys, SSO, role rules and monitoring.
 - [Peta](https://peta.io) - Self-hosted vault and gateway that asks a human before risky tool calls.
 - [Runlayer](https://www.runlayer.com) - Platform that ties identity, approved MCP servers and AI clients to one set of controls.
 - [Scalekit AgentKit](https://www.scalekit.com/agentkit) - Tool-calling layer that lets agents act for users with delegated auth and token storage.
