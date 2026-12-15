@@ -167,6 +167,7 @@ A gateway gives many agents one governed way into many MCP servers. Plain MCP se
 - [ReasonGate](https://github.com/cgrtml/reasongate) - Gate that blocks tool calls steered by untrusted tool output, giving a reason for each.
 - [SafeNode MCP Gateway](https://github.com/sp3ak/safenode-mcp-gateway) - Fail-closed proxy that denies, warns on or holds each tool call for approval.
 - [ScopeBlind Gateway](https://github.com/ScopeBlind/scopeblind-gateway) - Gateway with Cedar policies and signed receipts for each tool call.
+- [Sefra](https://sefra.io) - Self-hosted gateway that checks, holds, executes and undoes what agents write over MCP.
 - [Shield](https://github.com/AperionAI/shield) - Local proxy that blocks destructive commands and pins tool catalogs for coding agents.
 - [SidClaw](https://github.com/sidclawhq/platform) - Governance proxy with policy checks, human approval and hash-chained traces.
 
