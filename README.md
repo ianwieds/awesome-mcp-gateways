@@ -187,6 +187,7 @@ A gateway gives many agents one governed way into many MCP servers. Plain MCP se
 ## Hosted tool platforms
 
 - [Alpic](https://alpic.ai) - Cloud for deploying, monitoring and distributing MCP servers and ChatGPT apps.
+- [API.market MCP Gateway](https://api.market/mcp) - Hosted gateway that exposes 2,420+ marketplace APIs to agents over one MCP endpoint.
 - [Composio](https://composio.dev) - Tool platform with delegated auth across many apps, reachable over MCP.
 - [Klavis](https://github.com/Klavis-AI/klavis) - Open-source MCP integration platform with hosted servers and built-in auth.
 - [Manufact](https://manufact.com) - MCP cloud from the mcp-use team for deploying, testing and monitoring servers.
